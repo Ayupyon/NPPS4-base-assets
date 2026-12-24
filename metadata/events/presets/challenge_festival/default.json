@@ -1,0 +1,2091 @@
+{
+  "event_type": "challenge_festival",
+  "rules": {
+    "client_revision": "cf-jp01-0521-r1",
+    "version": "1.0",
+    "bgm_id": 1,
+    "courses": [
+      {
+        "course_id": 1,
+        "lp": 5,
+        "base_pt": [
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "exp": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "coin": [
+          300,
+          325,
+          350,
+          375,
+          400
+        ],
+        "bond": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "rounds": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "guest_rate": [
+          2500,
+          3250,
+          4000,
+          4750,
+          5500
+        ],
+        "drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 87,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 12,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 1,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 84,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 14,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 2,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 81,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 16,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 3,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 78,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 18,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 4,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 75,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 20,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 5,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ],
+        "boosted_drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 74,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 22,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 4,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 71,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 24,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 5,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 68,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 26,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 6,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 65,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 28,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 7,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 62,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 30,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 8,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ]
+      },
+      {
+        "course_id": 2,
+        "lp": 10,
+        "base_pt": [
+          91,
+          94,
+          97,
+          100,
+          103
+        ],
+        "exp": [
+          26,
+          29,
+          32,
+          35,
+          38
+        ],
+        "coin": [
+          600,
+          650,
+          700,
+          750,
+          800
+        ],
+        "bond": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "rounds": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "guest_rate": [
+          2500,
+          3250,
+          4000,
+          4750,
+          5500
+        ],
+        "drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 84,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 14,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 2,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 81,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 16,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 3,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 78,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 18,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 4,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 75,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 20,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 5,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 72,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 22,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 6,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ],
+        "boosted_drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 71,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 24,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 5,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 68,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 26,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 6,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 65,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 28,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 7,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 62,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 30,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 8,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 59,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 32,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 9,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ]
+      },
+      {
+        "course_id": 3,
+        "lp": 15,
+        "base_pt": [
+          158,
+          164,
+          170,
+          176,
+          182
+        ],
+        "exp": [
+          46,
+          51,
+          56,
+          61,
+          66
+        ],
+        "coin": [
+          900,
+          975,
+          1050,
+          1125,
+          1200
+        ],
+        "bond": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "rounds": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "guest_rate": [
+          2500,
+          3250,
+          4000,
+          4750,
+          5500
+        ],
+        "drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 81,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 16,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 3,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 78,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 18,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 4,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 75,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 20,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 5,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 72,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 22,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 6,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 69,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 24,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 7,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ],
+        "boosted_drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 68,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 26,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 6,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 65,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 28,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 7,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 62,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 30,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 8,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 59,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 32,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 9,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 56,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 34,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 10,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ]
+      },
+      {
+        "course_id": 4,
+        "lp": 25,
+        "base_pt": [
+          301,
+          320,
+          339,
+          358,
+          377
+        ],
+        "exp": [
+          83,
+          93,
+          103,
+          113,
+          123
+        ],
+        "coin": [
+          1200,
+          1300,
+          1400,
+          1500,
+          1600
+        ],
+        "bond": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "rounds": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "guest_rate": [
+          2500,
+          3250,
+          4000,
+          4750,
+          5500
+        ],
+        "drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 78,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 18,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 4,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 75,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 20,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 5,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 72,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 22,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 6,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 69,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 24,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 7,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 66,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 26,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 8,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ],
+        "boosted_drops": [
+          [
+            {
+              "grade": "bronze",
+              "weight": 65,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 28,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 7,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 62,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 30,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 8,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 59,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 32,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 9,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 56,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 34,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 10,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ],
+          [
+            {
+              "grade": "bronze",
+              "weight": 53,
+              "reward": {
+                "key": "box-bronze",
+                "threshold": 1,
+                "kind": "coin",
+                "item_id": 0,
+                "amount": 1000
+              }
+            },
+            {
+              "grade": "silver",
+              "weight": 36,
+              "reward": {
+                "key": "box-silver",
+                "threshold": 1,
+                "kind": "social",
+                "item_id": 0,
+                "amount": 500
+              }
+            },
+            {
+              "grade": "gold",
+              "weight": 11,
+              "reward": {
+                "key": "box-gold",
+                "threshold": 1,
+                "kind": "loveca",
+                "item_id": 0,
+                "amount": 1
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "lp_factors": [
+      1
+    ],
+    "score_percent": [
+      100,
+      105,
+      110,
+      115,
+      120
+    ],
+    "combo_percent": [
+      100,
+      102,
+      104,
+      106,
+      108
+    ],
+    "arrangements": [
+      {
+        "name": "提升经验值",
+        "item_id": 1,
+        "cost": 15000,
+        "effect": "exp",
+        "value": 10
+      },
+      {
+        "name": "提升活动点数",
+        "item_id": 2,
+        "cost": 5000,
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "name": "提升点击分数",
+        "item_id": 3,
+        "cost": 12500,
+        "effect": "score",
+        "value": 10
+      },
+      {
+        "name": "提升特技发动率",
+        "item_id": 4,
+        "cost": 12500,
+        "effect": "skill",
+        "value": 10
+      },
+      {
+        "name": "完美支援",
+        "item_id": 5,
+        "cost": 25000,
+        "effect": "perfect_support",
+        "value": 5
+      },
+      {
+        "name": "提升报酬概率",
+        "item_id": 6,
+        "cost": 50000,
+        "effect": "drop",
+        "value": 20
+      }
+    ],
+    "guests": [
+      {
+        "unit_id": 161,
+        "member": 2,
+        "costume": "cheer",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 162,
+        "member": 4,
+        "costume": "cheer",
+        "year": 2,
+        "group": "lily white",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 163,
+        "member": 8,
+        "costume": "cheer",
+        "year": 1,
+        "group": "Printemps",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 164,
+        "member": 7,
+        "costume": "cheer",
+        "year": 3,
+        "group": "lily white",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 165,
+        "member": 1,
+        "costume": "cheer",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 169,
+        "member": 3,
+        "costume": "cheer",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 170,
+        "member": 6,
+        "costume": "cheer",
+        "year": 1,
+        "group": "BiBi",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 171,
+        "member": 9,
+        "costume": "cheer",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 172,
+        "member": 5,
+        "costume": "cheer",
+        "year": 1,
+        "group": "lily white",
+        "effect": "pt",
+        "value": 10
+      },
+      {
+        "unit_id": 278,
+        "member": 1,
+        "costume": "fruit",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 279,
+        "member": 3,
+        "costume": "fruit",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 280,
+        "member": 5,
+        "costume": "fruit",
+        "year": 1,
+        "group": "lily white",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 281,
+        "member": 8,
+        "costume": "fruit",
+        "year": 1,
+        "group": "Printemps",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 282,
+        "member": 2,
+        "costume": "fruit",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 295,
+        "member": 6,
+        "costume": "fruit",
+        "year": 1,
+        "group": "BiBi",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 296,
+        "member": 7,
+        "costume": "fruit",
+        "year": 3,
+        "group": "lily white",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 297,
+        "member": 9,
+        "costume": "fruit",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 298,
+        "member": 4,
+        "costume": "fruit",
+        "year": 2,
+        "group": "lily white",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 374,
+        "member": 1,
+        "costume": "qipao",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 375,
+        "member": 2,
+        "costume": "qipao",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 376,
+        "member": 5,
+        "costume": "qipao",
+        "year": 1,
+        "group": "lily white",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 377,
+        "member": 7,
+        "costume": "qipao",
+        "year": 3,
+        "group": "lily white",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 378,
+        "member": 3,
+        "costume": "qipao",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 394,
+        "member": 4,
+        "costume": "qipao",
+        "year": 2,
+        "group": "lily white",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 395,
+        "member": 6,
+        "costume": "qipao",
+        "year": 1,
+        "group": "BiBi",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 396,
+        "member": 8,
+        "costume": "qipao",
+        "year": 1,
+        "group": "Printemps",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 397,
+        "member": 9,
+        "costume": "qipao",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 588,
+        "member": 3,
+        "costume": "game",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 589,
+        "member": 4,
+        "costume": "game",
+        "year": 2,
+        "group": "lily white",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 590,
+        "member": 5,
+        "costume": "game",
+        "year": 1,
+        "group": "lily white",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 591,
+        "member": 7,
+        "costume": "game",
+        "year": 3,
+        "group": "lily white",
+        "effect": "pt",
+        "value": 5
+      },
+      {
+        "unit_id": 592,
+        "member": 9,
+        "costume": "game",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "perfect_support",
+        "value": 1
+      },
+      {
+        "unit_id": 599,
+        "member": 2,
+        "costume": "game",
+        "year": 3,
+        "group": "BiBi",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 600,
+        "member": 6,
+        "costume": "game",
+        "year": 1,
+        "group": "BiBi",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 601,
+        "member": 8,
+        "costume": "game",
+        "year": 1,
+        "group": "Printemps",
+        "effect": "coin",
+        "value": 5
+      },
+      {
+        "unit_id": 602,
+        "member": 1,
+        "costume": "game",
+        "year": 2,
+        "group": "Printemps",
+        "effect": "pt",
+        "value": 5
+      }
+    ],
+    "missions": [
+      {
+        "mission_id": 1,
+        "match": "year",
+        "match_value": "1",
+        "condition": "full_hp",
+        "effect": "lp",
+        "value": 20,
+        "asset_name": "assets/image/event/cf0521/ms_m_type_01.png"
+      },
+      {
+        "mission_id": 2,
+        "match": "year",
+        "match_value": "2",
+        "condition": "full_hp",
+        "effect": "exp",
+        "value": 20,
+        "asset_name": "assets/image/event/cf0521/ms_m_type_02.png"
+      },
+      {
+        "mission_id": 3,
+        "match": "year",
+        "match_value": "3",
+        "condition": "full_hp",
+        "effect": "pt",
+        "value": 20,
+        "asset_name": "assets/image/event/cf0521/ms_m_type_03.png"
+      },
+      {
+        "mission_id": 4,
+        "match": "group",
+        "match_value": "Printemps",
+        "condition": "full_combo",
+        "effect": "pt",
+        "value": 30,
+        "asset_name": "assets/image/event/cf0521/ms_m_type_04.png"
+      },
+      {
+        "mission_id": 5,
+        "match": "group",
+        "match_value": "lily white",
+        "condition": "full_combo",
+        "effect": "lp",
+        "value": 30,
+        "asset_name": "assets/image/event/cf0521/ms_m_type_05.png"
+      },
+      {
+        "mission_id": 6,
+        "match": "group",
+        "match_value": "BiBi",
+        "condition": "full_combo",
+        "effect": "exp",
+        "value": 30,
+        "asset_name": "assets/image/event/cf0521/ms_m_type_06.png"
+      },
+      {
+        "mission_id": 7,
+        "match": "costume",
+        "match_value": "game",
+        "condition": "score_s",
+        "effect": "pt",
+        "value": 10,
+        "asset_name": "assets/image/event/cf0521/ms_m_group_01.png"
+      },
+      {
+        "mission_id": 8,
+        "match": "costume",
+        "match_value": "qipao",
+        "condition": "score_s",
+        "effect": "lp",
+        "value": 10,
+        "asset_name": "assets/image/event/cf0521/ms_m_group_02.png"
+      },
+      {
+        "mission_id": 9,
+        "match": "costume",
+        "match_value": "fruit",
+        "condition": "score_s",
+        "effect": "exp",
+        "value": 10,
+        "asset_name": "assets/image/event/cf0521/ms_m_group_04.png"
+      },
+      {
+        "mission_id": 10,
+        "match": "costume",
+        "match_value": "cheer",
+        "condition": "score_s",
+        "effect": "gold",
+        "value": 1,
+        "asset_name": "assets/image/event/cf0521/ms_m_group_05.png"
+      }
+    ],
+    "score_ranking": false,
+    "continue_cost": 1
+  }
+}

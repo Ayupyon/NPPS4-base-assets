@@ -1,0 +1,15 @@
+build/
+dist/
+cache/
+.cache/
+.venv/
+__pycache__/
+*.pyc
+*.db_
+*.sqlite
+*.sqlite3
+*.webp
+*.zip
+.DS_Store
+.ruff_cache/
+.pytest_cache/

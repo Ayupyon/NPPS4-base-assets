@@ -1,0 +1,3 @@
+Pillow>=10.0,<14
+honkypy>=0.2,<1
+pycryptodomex>=3.20,<4
