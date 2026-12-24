@@ -1,3 +1,3 @@
 Pillow>=10.0,<14
-honkypy>=0.2,<1
+honkypy @ https://github.com/DarkEnergyProcessor/honky-py/releases/download/0.2.0/honkypy-0.2.0-py3-none-any.whl
 pycryptodomex>=3.20,<4

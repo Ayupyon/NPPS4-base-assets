@@ -53,7 +53,7 @@ base-assets/
 ## Development & Verification
 
 - **Python version**: Python `3.12+` (matches `.github/workflows/ci.yml`).
-- **Dependencies**: Install from `requirements.txt` (`Pillow>=10.0,<14`, `honkypy>=0.2,<1`, `pycryptodomex>=3.20,<4`).
+- **Dependencies**: Install from `requirements.txt` (`Pillow>=10.0,<14`, `honkypy` `0.2.0` release wheel, `pycryptodomex>=3.20,<4`).
 - **Determinism**: Use `scripts/common.py` (`json_bytes`, `write_zip`, `zip_timestamp`) and `scripts/baseline.py` (`built_at`) so builds honor `SOURCE_DATE_EPOCH`.
 - **Offline CI boundary**: Do not add live `n4dlapi` scraping or large binary fixtures to GitHub Actions CI or `tests/`; test network acquisition and KLab decoding with mocked responses and synthetic fixtures.
 - **Fail closed**: Release builders, extractors, and verifiers must reject missing assets, corrupt ZIPs/CRCs, invalid SQLite databases, and checksum mismatches rather than emitting partial outputs.
