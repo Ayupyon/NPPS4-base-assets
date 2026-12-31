@@ -270,23 +270,28 @@ python3 scripts/client_base.py --verify dist/v0.6.1-client-base
 
 Always verify artifacts locally before creating an immutable tag or GitHub Release. Never overwrite or force-move an existing `v*-client-base` or `v*-resources` tag.
 
+- `v*-resources` releases **must** be published with `--latest` so `releases/latest` resolves to the newest official server resource baseline.
+- `v*-client-base` releases **must** be published with `--latest=false` (archived for client builds only; must not displace the repository `latest` release).
+
 ```bash
-# Publish v0.6.1-client-base
+# Publish v0.6.1-client-base (archival only; never set as latest)
 python3 scripts/client_base.py --verify dist/v0.6.1-client-base
 gh release create v0.6.1-client-base \
   dist/v0.6.1-client-base/android-assets.zip \
   dist/v0.6.1-client-base/common-assets.zip \
   dist/v0.6.1-client-base/ios-assets.zip \
   dist/v0.6.1-client-base/SHA256SUMS \
+  --latest=false \
   --title "v0.6.1-client-base" \
   --notes "Immutable official client overlay baseline archives (android/common/ios) with SHA256SUMS."
 
-# Publish v59.4.0-resources
+# Publish v59.4.0-resources (updates repository latest)
 python3 scripts/build_resources_release.py \
   --verify-only dist/v59.4.0-resources \
   --release-tag v59.4.0-resources
 gh release create v59.4.0-resources \
   dist/v59.4.0-resources/* \
+  --latest \
   --title "v59.4.0-resources" \
   --notes "Immutable pre-compiled official SIF 59.4 baseline modules and sharded WebP previews."
 ```
