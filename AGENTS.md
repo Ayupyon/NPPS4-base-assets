@@ -7,7 +7,7 @@ Guidelines for working in `base-assets/` (`NPPS4-base-assets`).
 `base-assets` is the thin, public, immutable official baseline repository for SIF `59.4`. It publishes two strictly tag-driven GitHub Release lines:
 
 - `v*-resources` (initial tag: `v59.4.0-resources`): pre-compiled official `59.4` baseline module bundles (`units-bundle.zip`, `items-bundle.zip`, `songs-bundle.zip`, `events-bundle.zip`, `previews-bundle.zip`, `previews-shard-NNN.zip`), `manifest.json`, and `SHA256SUMS`. Publish with `--latest`.
-- `v*-client-base` (initial tag: `v0.6.1-client-base`): client build overlay baseline archives (`android-assets.zip`, `common-assets.zip`, `ios-assets.zip`, and `SHA256SUMS`). Publish with `--latest=false` (archival only; must not hijack repository `latest`).
+- `v*-client-base` (initial tag: `v0.6.1-client-base`): client build overlay baseline archives (`android-assets.zip`, `common-assets.zip`, `ios-assets.zip`, and `SHA256SUMS`). Publish with `--latest=false` (archival only; must not displace repository `latest`).
 
 Mutable per-deployment overrides and custom entities do not belong in this repository.
 

@@ -270,11 +270,11 @@ python3 scripts/client_base.py --verify dist/v0.6.1-client-base
 
 Always verify artifacts locally before creating an immutable tag or GitHub Release. Never overwrite or force-move an existing `v*-client-base` or `v*-resources` tag.
 
-- `v*-resources` releases **must** be published with `--latest` so `releases/latest` resolves to the newest official server resource baseline.
-- `v*-client-base` releases **must** be published with `--latest=false` (archived for client builds only; must not displace the repository `latest` release).
+- `v*-resources` releases must be published with `--latest` so `releases/latest` resolves to the newest official server resource baseline.
+- `v*-client-base` releases must be published with `--latest=false` (archived for client builds only; must not displace the repository `latest` release).
 
 ```bash
-# Publish v0.6.1-client-base (archival only; never set as latest)
+# Publish v0.6.1-client-base
 python3 scripts/client_base.py --verify dist/v0.6.1-client-base
 gh release create v0.6.1-client-base \
   dist/v0.6.1-client-base/android-assets.zip \
@@ -285,7 +285,7 @@ gh release create v0.6.1-client-base \
   --title "v0.6.1-client-base" \
   --notes "Immutable official client overlay baseline archives (android/common/ios) with SHA256SUMS."
 
-# Publish v59.4.0-resources (updates repository latest)
+# Publish v59.4.0-resources
 python3 scripts/build_resources_release.py \
   --verify-only dist/v59.4.0-resources \
   --release-tag v59.4.0-resources
